@@ -6,7 +6,7 @@ st.subheader("Get answer of making any type of recipe",text_alignment="center")
 
 question=st.chat_input("Enter your question")
 
-client=Groq(api_key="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")
+client=Groq(api_key="Your api key")
 
 if question:
     st.chat_message("user").write("question")
